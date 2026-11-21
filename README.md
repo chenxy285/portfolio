@@ -4,12 +4,16 @@
 
 
 
-## Education							       		
+## Education	
+- M.S.  Artificial Intelligence	| KU Leuven (_September 2026_)	 			 
 - M.S.  Applied Geographic Information Systems	| National University of Singapore (_August 2021_)	 			        		
 - B.S.  Human Geography and Urban-rural Planning | Sun Yat-sen University (_June 2019_)
 
 ## Work experience 
-**Research Associate @ Urban Ecology Lab, National University of Singapore(_February 2024 - present_)**
+**Researcher @ Future Cities Lab, Singapore ETH Center(_February 2025 - September 2025_)**
+- Contributed to developing and testing an AI-powered dashboard for urban ecological assessment, supporting the application of machine learning to data-driven urban planning and design across cities.
+
+**Research Associate @ Urban Ecology Lab, National University of Singapore(_February 2024 - December 2024_)**
 - Research on a novel method for measuring urban park accessibility: examining the ‘quarter-mile rule’.
 
 **Research Engineer @ School of Computing and Information Systems, Singapore Management University (_December 2021 - December 2023_)**
