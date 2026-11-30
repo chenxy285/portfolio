@@ -1,7 +1,6 @@
 title: Chen Xinyu
 logo: /assets/imgs/logo.png
-description: Hello! I'm Xinyu, a researcher with a background spanning Human Geography and Artificial Intelligence, I explore how computational methods and multimodal data can help us better understand people and their interactions with the world.
-show_downloads: false
+description: Hello! I'm Xinyu, a researcher with a background spanning Human Geography and Artificial Intelligence. 
 theme: jekyll-theme-minimal
 social_links:
   - { platform: linkedin,user_url: "www.linkedin.com/in/chxinyu" }
