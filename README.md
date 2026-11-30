@@ -75,9 +75,6 @@ This thesis explored how children's observable behaviours, particularly gaze pat
 Developed codes to aggregate over a million records of order-level taxi data into trip-level taxi data. For more details, please [View codes](https://github.com/chenxy285/gojek_taxi/tree/main).
 
 
----
-
-
 <!--## Other coursework projects
 
 ### Spatial-temporal Analysis of Taxi Demand in New York City
