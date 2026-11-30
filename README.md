@@ -1,6 +1,6 @@
 ## Research Interests
 
-#### Urban Data Science, Machine Learning applications, Human-computer Interaction in accessibility
+#### Human-centered Computing, Urban Computing, Artificial Intelligent applications
 
 
 
@@ -31,6 +31,17 @@
 
 
 ## Research Projects
+
+<a name="gaze"></a>
+### AI for predicting Children’s Language Learning ability 
+##### Human-centered Computing, Eye-tracking
+[Thesis](https://repository.teneo.libis.be/delivery/DeliveryManagerServlet?dps_pid=IE98668054)
+
+This thesis explored how children's observable behaviours, particularly gaze patterns and gaze–gesture interactions, could be used to predict word-learning performance and support the identification of potential language-learning difficulties.
+- Processed eye-tracking and stimuli data to engineer children’s gaze features
+- Applied Sapiens for automatic body-part segmentation to support gaze–gesture feature extraction
+- Trained and evaluated machine learning models to predict children’s word-learning performance from gaze features
+
 <a name="smartbfa"></a>
 ### Smart Barrier-Free Access (SmartBFA) 
 ##### HCI in urban accessibility
@@ -73,7 +84,7 @@ Developed codes to aggregate over a million records of order-level taxi data int
 ---
 
 
-## Other coursework projects
+<!--## Other coursework projects
 
 ### Spatial-temporal Analysis of Taxi Demand in New York City
 ##### Urban Science, spatio-temporal analytics, transportation
@@ -86,7 +97,7 @@ Developed codes to aggregate over a million records of order-level taxi data int
 ##### Urban Science, spatial analytics, real estate
 [View project report and data](https://github.com/chenxy285/Airbnb_study)<br>
 <br>
-![airbnbUS](assets/imgs/airbnbUS.png)
+![airbnbUS](assets/imgs/airbnbUS.png)-->
 
 ---
 
