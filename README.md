@@ -30,6 +30,7 @@
 ### AI for predicting Children’s Language Learning ability 
 ##### Human-centered Computing, Eye-tracking
 [Thesis](https://repository.teneo.libis.be/delivery/DeliveryManagerServlet?dps_pid=IE98668054)
+[Codes](https://github.com/chenxy285/gaze-language-learning)
 
 This thesis explored how children's observable behaviours, particularly gaze patterns and gaze–gesture interactions, could be used to predict word-learning performance and support the identification of potential language-learning difficulties.
 - Processed eye-tracking and stimuli data to engineer children’s gaze features
