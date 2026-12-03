@@ -1,6 +1,6 @@
 ## Research Interests
 
-#### Human-centered Computing, Urban Computing, Artificial Intelligent applications
+#### Human-centered Computing, Urban Computing, Artificial Intelligent Applications
 
 
 
