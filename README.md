@@ -27,7 +27,7 @@
 ## Research Projects
 
 <a name="gaze"></a>
-### AI for predicting Children’s Language Learning ability 
+### AI for Predicting Word Learning Ability of Children 
 ##### Human-centered Computing, Eye-tracking
 [Thesis](https://repository.teneo.libis.be/delivery/DeliveryManagerServlet?dps_pid=IE98668054)  
 [Codes](https://github.com/chenxy285/gaze-language-learning)
